@@ -1,10 +1,4 @@
-# reports
-
-Written coursework reports. Currently one.
-
----
-
-## Comparing five supervised learning models on air quality classification
+# Comparing five supervised learning models on air quality classification
 
 **[air-quality-classification-comparison.pdf](air-quality-classification-comparison.pdf)** —
 34 pages, NeurIPS format, **written in Spanish**.
